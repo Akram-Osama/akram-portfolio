@@ -24,7 +24,7 @@
       <header class="topline">
         <div class="logo-space" aria-label="Logo space reserved"></div>
         <nav class="main-nav" aria-label="Main navigation">
-          <a href="#" aria-disabled="true" tabindex="-1">Work</a>
+          <a href="#work">Work</a>
           <a href="#about">About</a>
           <a href="#" aria-disabled="true" tabindex="-1">Contact</a>
         </nav>
@@ -40,9 +40,7 @@
         <p class="specialty">Front-End Developer</p>
         <p class="description">Design-minded. Detail-focused. Built for the web.</p>
         <div class="cta-wrap">
-          <button class="explore-button" type="button" aria-label="Explore work — coming soon">
-            <span>Explore Work</span>
-          </button>
+          <a class="explore-button" href="#work"><span>Explore Work</span></a>
         </div>
       </section>
 
@@ -50,6 +48,53 @@
         <div class="availability">Available for select projects</div>
         <div class="coordinates">31°12' N &nbsp; 29°55' E</div>
       </footer>
+    </section>
+
+    <section class="work-section" id="work" aria-labelledby="work-title">
+      <div class="work-inner">
+        <div class="work-intro">
+          <div>
+            <p class="about-eyebrow">Selected projects</p>
+            <h2 id="work-title">A few things<br /><span>made for the web.</span></h2>
+          </div>
+          <p class="work-note">A collection of concepts and builds focused on clear design, useful details, and
+            thoughtful interactions.</p>
+        </div>
+        <div class="project-grid">
+          <a class="project-card" href="project-01.html" aria-label="View The Daily Grind project">
+            <div class="project-image"><img src="assets/the daily grind.png"
+                alt="The Daily Grind cafe website hero preview" /><span class="project-open"
+                aria-hidden="true">↗</span></div>
+            <div class="project-info">
+              <div>
+                <h3>The Daily Grind</h3>
+                <p>Cafe / Social</p>
+              </div><span class="project-index">01</span>
+            </div>
+          </a>
+          <a class="project-card" href="project-02.html" aria-label="View Vertex project">
+            <div class="project-image"><img src="assets/vertex.png" alt="Vertex architecture website hero preview" /><span
+                class="project-open" aria-hidden="true">↗</span></div>
+            <div class="project-info">
+              <div>
+                <h3>Vertex</h3>
+                <p>building / architecture</p>
+              </div><span class="project-index">02</span>
+            </div>
+          </a>
+          <a class="project-card" href="project-03.html" aria-label="View Avora Restaurant project">
+            <div class="project-image"><img src="assets/avora restaurant.png"
+                alt="Avora Restaurant website hero preview" /><span class="project-open"
+                aria-hidden="true">↗</span></div>
+            <div class="project-info">
+              <div>
+                <h3>Avora Restaurant</h3>
+                <p>Food / Hospitality</p>
+              </div><span class="project-index">03</span>
+            </div>
+          </a>
+        </div>
+      </div>
     </section>
 
     <section class="about-section" id="about" aria-labelledby="about-title">
