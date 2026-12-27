@@ -202,6 +202,74 @@ main {
   background: radial-gradient(ellipse at 18% 20%, rgba(112, 127, 151, .09), transparent 45%), #050609;
 }
 
+.contact-section {
+  position: relative;
+  z-index: 1;
+  padding: clamp(76px, 9vw, 118px) clamp(24px, 7vw, 104px);
+  border-top: 1px solid rgba(210, 218, 230, .09);
+  background: #050609;
+}
+
+.contact-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: clamp(40px, 9vw, 120px);
+  width: min(100%, 1120px);
+  margin: 0 auto;
+}
+
+.contact-copy h2 {
+  margin: 0;
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(2.7rem, 5vw, 4.6rem);
+  font-weight: 300;
+  letter-spacing: -.06em;
+  line-height: 1.06;
+}
+
+.contact-copy h2 span {
+  color: #858c96;
+}
+
+.contact-links {
+  border-top: 1px solid var(--line);
+}
+
+.contact-links a {
+  display: grid;
+  grid-template-columns: 24px minmax(72px, .7fr) 1fr;
+  align-items: center;
+  gap: 15px;
+  min-height: 58px;
+  border-bottom: 1px solid var(--line);
+  color: #d8dce3;
+  text-decoration: none;
+  font-size: 12px;
+  transition: color .25s ease, padding .25s ease;
+}
+
+.contact-links a:hover {
+  padding-left: 5px;
+  color: #fff;
+}
+
+.contact-links svg {
+  width: 19px;
+  height: 19px;
+  color: #aeb5c0;
+}
+
+.contact-handle {
+  justify-self: end;
+  color: rgba(210, 218, 230, .42);
+  font-size: 10px;
+}
+
+.contact-links a:hover .contact-handle {
+  color: rgba(230, 234, 240, .72);
+}
+
 .about-inner {
   display: grid;
   grid-template-columns: minmax(0, .9fr) minmax(300px, 1fr);
@@ -671,6 +739,15 @@ h1 {
 
   .about-section {
     padding: 82px 22px;
+  }
+
+  .contact-section {
+    padding: 76px 22px;
+  }
+
+  .contact-inner {
+    grid-template-columns: 1fr;
+    gap: 36px;
   }
 
   .work-section {
