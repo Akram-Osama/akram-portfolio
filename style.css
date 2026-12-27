@@ -389,18 +389,47 @@ main {
   border-bottom: 1px solid rgba(210, 218, 230, .09);
 }
 
-/* Reserved for the user's own logo. */
-.logo-space {
+.brand-mark {
+  position: relative;
+  grid-column: 1;
+  grid-row: 1;
+  justify-self: start;
+  display: block;
+  width: 72px;
+  height: 54px;
+  overflow: hidden;
+  transform: translateY(5px);
+  transition: transform .25s ease;
+}
+
+.nav-spacer {
   width: 100%;
   min-width: 80px;
   min-height: 28px;
 }
 
+.brand-mark img {
+  position: absolute;
+  top: -29px;
+  left: -25px;
+  display: block;
+  width: 102px;
+  height: 102px;
+  max-width: none;
+}
+
 .main-nav {
+  grid-column: 2;
+  grid-row: 1;
+  justify-self: center;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: clamp(25px, 4vw, 54px);
+}
+
+.menu-toggle {
+  display: none;
 }
 
 .main-nav a {
@@ -686,22 +715,55 @@ h1 {
     grid-template-columns: 1fr auto;
   }
 
-  .logo-space {
-    min-height: 25px;
+  .nav-spacer {
+    display: none;
+  }
+
+  .brand-mark {
+    grid-column: 1;
+    grid-row: 1;
+    width: 62px;
+    height: 48px;
+  }
+
+  .brand-mark img {
+    top: -25px;
+    left: -21px;
+    width: 90px;
+    height: 100px;
   }
 
   .main-nav {
-    gap: clamp(17px, 4.5vw, 30px);
+    position: static;
+    z-index: auto;
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: end;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    gap: clamp(15px, 3.5vw, 25px);
+    width: auto;
+    min-height: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    visibility: visible;
+    transform: none;
+    transition: none;
   }
 
   .main-nav a {
-    font-size: 9px;
+    width: auto;
+    padding: 9px 0;
+    font-size: 10px;
     letter-spacing: .11em;
   }
 
-  .nav-side {
-    display: none;
-  }
 
   .hero-content {
     padding: 8vh 0;
