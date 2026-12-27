@@ -319,7 +319,9 @@ main {
   font-weight: 500;
 }
 
-.about-copy p + p { margin-top: 16px; }
+.about-copy p+p {
+  margin-top: 16px;
+}
 
 .about-copy .about-lead {
   margin-bottom: 19px;
