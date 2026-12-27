@@ -314,6 +314,13 @@ main {
   line-height: 1.9;
 }
 
+.about-copy strong {
+  color: inherit;
+  font-weight: 500;
+}
+
+.about-copy p + p { margin-top: 16px; }
+
 .about-copy .about-lead {
   margin-bottom: 19px;
   color: #d7dce4;
