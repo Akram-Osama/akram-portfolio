@@ -9,16 +9,20 @@
 
     * { box-sizing: border-box; }
     html, body { min-height: 100%; }
+    html { scroll-behavior: smooth; }
     body {
       margin: 0;
       background: var(--bg);
       color: var(--white);
       font-family: "DM Sans", sans-serif;
-      overflow: hidden;
+      overflow-x: hidden;
     }
+    main { position: relative; isolation: isolate; }
 
     .hero {
-      position: relative;
+      position: sticky;
+      top: 0;
+      z-index: 0;
       isolation: isolate;
       display: flex;
       min-height: 100svh;
@@ -28,6 +32,68 @@
       background:
         radial-gradient(ellipse at 50% 48%, rgba(67, 77, 94, .10), transparent 43%),
         linear-gradient(180deg, #030405 0%, #050609 55%, #030405 100%);
+    }
+
+    .about-section {
+      position: relative;
+      z-index: 1;
+      overflow: hidden;
+      min-height: 72vh;
+      padding: clamp(88px, 12vw, 160px) clamp(24px, 7vw, 104px);
+      border-top: 1px solid rgba(210, 218, 230, .09);
+      background: radial-gradient(ellipse at 18% 20%, rgba(112,127,151,.09), transparent 45%), #050609;
+    }
+    .about-inner {
+      display: grid;
+      grid-template-columns: minmax(0, .9fr) minmax(300px, 1fr);
+      gap: clamp(48px, 10vw, 150px);
+      width: min(100%, 1120px);
+      margin: 0 auto;
+    }
+    .about-eyebrow {
+      margin: 0 0 25px;
+      color: var(--silver);
+      font-size: 9px;
+      font-weight: 500;
+      letter-spacing: .24em;
+      text-transform: uppercase;
+    }
+    .about-heading h2 {
+      margin: 0;
+      font-family: "Manrope", sans-serif;
+      font-size: clamp(2.5rem, 5vw, 4.7rem);
+      font-weight: 300;
+      letter-spacing: -.06em;
+      line-height: 1.08;
+    }
+    .about-heading h2 span { color: #858c96; }
+    .about-copy { align-self: center; max-width: 510px; }
+    .about-copy p {
+      margin: 0;
+      color: rgba(220, 225, 233, .62);
+      font-family: "Manrope", sans-serif;
+      font-size: 14px;
+      font-weight: 300;
+      line-height: 1.9;
+    }
+    .about-copy .about-lead {
+      margin-bottom: 19px;
+      color: #d7dce4;
+      font-size: clamp(17px, 1.7vw, 21px);
+      line-height: 1.65;
+    }
+    .about-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 28px;
+      margin-top: 34px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      color: rgba(210, 218, 230, .48);
+      font-size: 9px;
+      font-weight: 500;
+      letter-spacing: .13em;
+      text-transform: uppercase;
     }
 
     #starfield {
@@ -319,6 +385,10 @@
       .specialty { margin-top: 15px; font-size: 10px; letter-spacing: .22em; }
       .description { max-width: 290px; }
       .bottomline { align-items: flex-end; }
+      .about-section { padding: 82px 22px; }
+      .about-inner { grid-template-columns: 1fr; gap: 34px; }
+      .about-heading h2 { font-size: clamp(2.6rem, 10vw, 4rem); }
+      .about-copy { max-width: 600px; }
       .availability, .coordinates { font-size: 8px; letter-spacing: .1em; }
     }
 

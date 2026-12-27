@@ -12,7 +12,8 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main class="hero">
+  <main>
+   <section class="hero" id="home">
     <canvas id="starfield" aria-hidden="true"></canvas>
     <div class="nebula" aria-hidden="true"></div>
 
@@ -20,7 +21,7 @@
       <div class="logo-space" aria-label="Logo space reserved"></div>
       <nav class="main-nav" aria-label="Main navigation">
         <a href="#" aria-disabled="true" tabindex="-1">Work</a>
-        <a href="#" aria-disabled="true" tabindex="-1">About</a>
+        <a href="#about">About</a>
         <a href="#" aria-disabled="true" tabindex="-1">Contact</a>
       </nav>
       <div class="nav-side">Portfolio&nbsp; / &nbsp;2026</div>
@@ -45,6 +46,21 @@
       <div class="availability">Available for select projects</div>
       <div class="coordinates">31°12' N &nbsp; 29°55' E</div>
     </footer>
+   </section>
+
+   <section class="about-section" id="about" aria-labelledby="about-title">
+     <div class="about-inner">
+       <div class="about-heading">
+         <p class="about-eyebrow">A little about me</p>
+         <h2 id="about-title">Thoughtful work,<br /><span>made for people.</span></h2>
+       </div>
+       <div class="about-copy">
+         <p class="about-lead">I’m Akram, a front-end developer who enjoys turning ideas into clear, considered digital experiences.</p>
+         <p>I care about the details that make a website feel right: a simple layout, smooth interactions, and a responsive experience that works wherever you are. I’m always learning, exploring new ideas, and looking for thoughtful ways to bring them to life on the web.</p>
+         <div class="about-meta"><span>Based in Egypt</span><span>Available for select projects</span></div>
+       </div>
+     </div>
+   </section>
   </main>
 
   <script src="script.js" defer></script>
