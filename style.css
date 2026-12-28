@@ -210,6 +210,72 @@ main {
   background: #050609;
 }
 
+.stack-section {
+  position: relative;
+  z-index: 1;
+  padding: clamp(88px, 11vw, 145px) clamp(24px, 7vw, 104px);
+  border-top: 1px solid rgba(210, 218, 230, .09);
+  background: #07080b;
+}
+
+.stack-inner {
+  width: min(100%, 1120px);
+  margin: 0 auto;
+}
+
+.stack-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 36px;
+  margin-bottom: clamp(38px, 5vw, 62px);
+}
+
+.stack-heading h2 {
+  margin: 0;
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(2.6rem, 5.2vw, 4.8rem);
+  font-weight: 300;
+  letter-spacing: -.065em;
+  line-height: 1.04;
+}
+
+.stack-heading h2 span { color: #858c96; }
+
+.stack-note {
+  max-width: 300px;
+  margin: 0 0 5px;
+  color: rgba(220, 225, 233, .55);
+  font-family: "Manrope", sans-serif;
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 1.8;
+}
+
+.stack-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.stack-item {
+  display: flex;
+  min-height: 150px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 17px;
+  color: rgba(235, 238, 243, .76);
+  font-size: 11px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.stack-item + .stack-item { border-left: 1px solid var(--line); }
+.stack-item svg { width: 36px; height: 36px; color: #e6e9ef; transition: transform .25s ease; }
+.stack-item:hover svg { transform: translateY(-4px); }
+
 .contact-inner {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -820,6 +886,17 @@ h1 {
     grid-template-columns: 1fr;
     gap: 36px;
   }
+
+  .stack-section { padding: 82px 22px; }
+
+  .stack-heading { display: block; }
+
+  .stack-note { margin-top: 22px; }
+
+  .stack-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .stack-item { min-height: 125px; }
+  .stack-item:nth-child(4) { border-left: 0; }
+  .stack-item:nth-child(n + 4) { border-top: 1px solid var(--line); }
 
   .work-section {
     padding: 82px 22px 96px;
