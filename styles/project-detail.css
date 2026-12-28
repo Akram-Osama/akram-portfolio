@@ -118,6 +118,10 @@ a {
   letter-spacing: .015em;
 }
 
+.avora-page .project-intro h1 {
+  letter-spacing: .015em;
+}
+
 .project-summary {
   margin: 0;
   color: rgba(220, 225, 233, .58);
