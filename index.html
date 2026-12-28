@@ -24,7 +24,11 @@
 
       <header class="topline">
         <div class="nav-spacer" aria-hidden="true"></div>
-        <nav class="main-nav" aria-label="Main navigation">
+        <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"
+          aria-controls="main-nav">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="main-nav" id="main-nav" aria-label="Main navigation">
           <a href="#work">Work</a>
           <a href="#about">About</a>
           <a href="#tech-stack">Tech Stack</a>
@@ -33,7 +37,7 @@
         </nav>
         <a class="brand-mark" href="#home" aria-label="Akram Abdelkarim home">
           <img src="assets/logo.png" alt="Akram Abdelkarim logo" />
-        </a>
+        </a>س
       </header>
 
       <section class="hero-content" aria-labelledby="hero-title">
@@ -65,38 +69,19 @@
           <p class="work-note">A collection of concepts and builds focused on clear design, useful details, and
             thoughtful interactions.</p>
         </div>
-        <div class="project-grid">
+        <div class="project-grid" role="region" aria-label="Projects carousel" tabindex="0">
           <a class="project-card" href="project-01.html" aria-label="View The Daily Grind project">
             <div class="project-image"><img src="assets/the daily grind.png"
-                alt="The Daily Grind cafe website hero preview" /><span class="project-open" aria-hidden="true">↗</span>
-            </div>
-            <div class="project-info">
-              <div>
-                <h3>The Daily Grind</h3>
-                <p>Cafe / Social</p>
-              </div><span class="project-index">01</span>
+                alt="The Daily Grind cafe website hero preview" />
             </div>
           </a>
           <a class="project-card" href="project-02.html" aria-label="View Vertex project">
-            <div class="project-image"><img src="assets/vertex.png"
-                alt="Vertex architecture website hero preview" /><span class="project-open" aria-hidden="true">↗</span>
-            </div>
-            <div class="project-info">
-              <div>
-                <h3>Vertex</h3>
-                <p>building / architecture</p>
-              </div><span class="project-index">02</span>
+            <div class="project-image"><img src="assets/vertex.png" alt="Vertex architecture website hero preview" />
             </div>
           </a>
           <a class="project-card" href="project-03.html" aria-label="View Avora Restaurant project">
             <div class="project-image"><img src="assets/avora restaurant.png"
-                alt="Avora Restaurant website hero preview" /><span class="project-open" aria-hidden="true">↗</span>
-            </div>
-            <div class="project-info">
-              <div>
-                <h3>Avora Restaurant</h3>
-                <p>Food / Hospitality</p>
-              </div><span class="project-index">03</span>
+                alt="Avora Restaurant website hero preview" />
             </div>
           </a>
         </div>
@@ -170,7 +155,7 @@
             <h2 id="certificates-title">My<br /><span>certificates.</span></h2>
           </div>
         </div>
-        <div class="certificates-grid">
+        <div class="certificates-grid" role="region" aria-label="Certificates carousel" tabindex="0">
           <article class="certificate-card">
             <img src="assets/certs/Course_Certificate_En.png" alt="English Course Certificate" />
             <h3>JavaScript Course Mahara-Tech</h3>
