@@ -218,6 +218,76 @@ main {
   background: #07080b;
 }
 
+.certificates-section {
+  position: relative;
+  z-index: 1;
+  padding: clamp(78px, 10vw, 130px) clamp(24px, 7vw, 104px);
+  border-top: 1px solid rgba(210, 218, 230, .09);
+  background: radial-gradient(ellipse at 82% 20%, rgba(112, 127, 151, .08), transparent 45%), #050609;
+}
+
+.certificates-inner {
+  width: min(100%, 1120px);
+  margin: 0 auto;
+}
+
+.certificates-heading {
+  margin-bottom: clamp(34px, 4.5vw, 56px);
+}
+
+.certificates-heading h2 {
+  margin: 0;
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(2.6rem, 5.2vw, 4.8rem);
+  font-weight: 300;
+  letter-spacing: -.065em;
+  line-height: 1.04;
+}
+
+.certificates-heading h2 span {
+  color: #858c96;
+}
+
+.certificates-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.certificate-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: stretch;
+  padding: 12px;
+  border: 1px solid rgba(210, 218, 230, .13);
+  border-radius: 3px;
+  background: linear-gradient(145deg, rgba(255, 255, 255, .045), rgba(255, 255, 255, .012));
+  transition: border-color .25s ease, transform .25s ease, background .25s ease;
+}
+
+.certificate-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.42;
+  object-fit: contain;
+  background: rgba(0, 0, 0, .24);
+}
+
+.certificate-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(210, 218, 230, .32);
+  background: linear-gradient(145deg, rgba(255, 255, 255, .07), rgba(255, 255, 255, .018));
+}
+
+.certificate-card h3 {
+  margin: 15px 5px 5px;
+  color: #e5e8ed;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
 .stack-inner {
   width: min(100%, 1120px);
   margin: 0 auto;
@@ -240,7 +310,9 @@ main {
   line-height: 1.04;
 }
 
-.stack-heading h2 span { color: #858c96; }
+.stack-heading h2 span {
+  color: #858c96;
+}
 
 .stack-note {
   max-width: 300px;
@@ -272,9 +344,20 @@ main {
   text-transform: uppercase;
 }
 
-.stack-item + .stack-item { border-left: 1px solid var(--line); }
-.stack-item svg { width: 36px; height: 36px; color: #e6e9ef; transition: transform .25s ease; }
-.stack-item:hover svg { transform: translateY(-4px); }
+.stack-item+.stack-item {
+  border-left: 1px solid var(--line);
+}
+
+.stack-item svg {
+  width: 36px;
+  height: 36px;
+  color: #e6e9ef;
+  transition: transform .25s ease;
+}
+
+.stack-item:hover svg {
+  transform: translateY(-4px);
+}
 
 .contact-inner {
   display: grid;
@@ -887,16 +970,51 @@ h1 {
     gap: 36px;
   }
 
-  .stack-section { padding: 82px 22px; }
+  .stack-section {
+    padding: 82px 22px;
+  }
 
-  .stack-heading { display: block; }
+  .certificates-section {
+    padding: 82px 22px;
+  }
 
-  .stack-note { margin-top: 22px; }
+  .certificates-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
 
-  .stack-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .stack-item { min-height: 125px; }
-  .stack-item:nth-child(4) { border-left: 0; }
-  .stack-item:nth-child(n + 4) { border-top: 1px solid var(--line); }
+  .certificate-card {
+    padding: 9px;
+  }
+
+  .certificate-card h3 {
+    margin: 12px 3px 4px;
+    font-size: 12px;
+  }
+
+  .stack-heading {
+    display: block;
+  }
+
+  .stack-note {
+    margin-top: 22px;
+  }
+
+  .stack-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .stack-item {
+    min-height: 125px;
+  }
+
+  .stack-item:nth-child(4) {
+    border-left: 0;
+  }
+
+  .stack-item:nth-child(n + 4) {
+    border-top: 1px solid var(--line);
+  }
 
   .work-section {
     padding: 82px 22px 96px;
